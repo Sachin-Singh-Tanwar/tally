@@ -6004,5 +6004,35 @@
     "error": null,
     "staged": false,
     "event": "schedule"
+  },
+  {
+    "ts": "2026-11-30T09:35:40Z",
+    "target": "portfolio",
+    "ok": true,
+    "latency_ms": 153,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
+  },
+  {
+    "ts": "2026-11-30T09:35:40Z",
+    "target": "gh_api",
+    "ok": true,
+    "latency_ms": 21,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
+  },
+  {
+    "ts": "2026-11-30T09:35:40Z",
+    "target": "apify_api",
+    "ok": true,
+    "latency_ms": 258,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
   }
 ]
