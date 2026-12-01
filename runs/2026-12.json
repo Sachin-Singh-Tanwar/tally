@@ -448,5 +448,35 @@
     "error": null,
     "staged": false,
     "event": "schedule"
+  },
+  {
+    "ts": "2026-12-01T07:35:37Z",
+    "target": "portfolio",
+    "ok": true,
+    "latency_ms": 256,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
+  },
+  {
+    "ts": "2026-12-01T07:35:37Z",
+    "target": "gh_api",
+    "ok": true,
+    "latency_ms": 113,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
+  },
+  {
+    "ts": "2026-12-01T07:35:37Z",
+    "target": "apify_api",
+    "ok": true,
+    "latency_ms": 216,
+    "status_code": 200,
+    "error": null,
+    "staged": false,
+    "event": "schedule"
   }
 ]
